@@ -56,14 +56,12 @@ const [day, setDay] = useState<number | null>(
     setShake((n) => n + 1);
     if (!revealed) setTimeout(() => setRevealed(true), 1100);
   };
-  //useEffect(() => {
-    //const d = new Date();
-    //const d = new Date(2026, 11, 24);
-
-    //const t = d.getMonth() === 11 ? Math.min(d.getDate(), 24) : 0;
-   // setToday(t);
-    //setDay(t || null);
-  //}, []);
+  useEffect(() => {
+    const d = new Date();
+      const t = d.getMonth() === 11 ? Math.min(d.getDate(), 24) : 0;
+   setToday(t);
+    setDay(t || null);
+  }, []);
   const movie = day ? MOVIES[day - 1] : undefined;
 
   return (
