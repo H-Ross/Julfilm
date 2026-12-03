@@ -7,7 +7,7 @@
 export type Movie = { title: string; where: string; poster?: string };
 export const MOVIES: Movie[] = [
   { title: "The Holiday Calendar", where: "Netflix", poster: "/posters/1_theHolidayCalendar.jpg" },
-  { title: "The Holiday", where: "Disney+", poster: "/posters/2_theHoliday.jpg" },
+  { title: "The Holiday", where: "Netflix", poster: "/posters/2_theHoliday.jpg" },
   { title: "Holidate", where: "Netflix", poster: "/posters/3_Holidate.jpg" },
   { title: "The Christmas Chronicles", where: "Netflix", poster: "/posters/4_ChristmasChronicles.jpg" },
   { title: "Rudolph the Red-Nosed Reindeer", where: "YouTube", poster: "/posters/5_Rudolf.jpg" },
