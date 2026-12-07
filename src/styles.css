@@ -317,3 +317,72 @@ h1.font-display { text-shadow: 0 0 20px oklch(0.55 0.21 25 / 60%), 0 3px 0 var(-
     linear-gradient(180deg, oklch(0.58 0.23 27), oklch(0.5 0.21 27) 70%, oklch(0.38 0.16 26)) !important; }
 .stand::after { background: radial-gradient(ellipse at 50% 30%, oklch(0.88 0.12 88), oklch(0.62 0.12 72) 60%, oklch(0.38 0.08 60)); }
 .stand-plaque { color: oklch(0.25 0.06 40); border-color: oklch(0.55 0.11 68); background: linear-gradient(180deg, oklch(0.95 0.09 92), oklch(0.78 0.14 82) 55%, oklch(0.66 0.13 74)); }
+
+
+
+/* Keep the movie information above the globe's base. */
+.movie-content {
+  position: absolute;
+  inset: 12% 16% 22%;
+}
+
+.movie-layout {
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  gap: 8px;
+}
+
+.movie-poster-slot {
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.movie-poster-slot .movie-poster {
+  width: auto;
+  height: auto;
+  max-width: 42%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.movie-title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.movie-watch {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.movie-watch .streaming-badge {
+  margin-left: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .movie-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 400px) {
+  .movie-title {
+    font-size: 20px;
+  }
+
+  .movie-layout {
+    gap: 6px;
+  }
+}
