@@ -10,7 +10,7 @@ export const MOVIES: Movie[] = [
   { title: "The Holiday", where: "Netflix", poster: "/posters/2_theHoliday.jpg" },
   { title: "Holidate", where: "Netflix", poster: "/posters/3_Holidate.jpg" },
   { title: "The Christmas Chronicles", where: "Netflix", poster: "/posters/4_ChristmasChronicles.jpg" },
-  { title: "Rudolph the Red-Nosed Reindeer", where: "YouTube", poster: "/posters/5_Rudolf.jpg" },
+  { title: "Rudolph the Red-Nosed Reindeer", where: "Click Here", poster: "/posters/5_Rudolf.jpg", watchUrl: "https://www.youtube.com/watch?v=6BgmlAoAd7M" },
   { title: "How the Grinch Stole Christmas", where: "Disney+", poster: "/posters/6_Grinch.jpg" },
   { title: "Christmas at the Plaza", where: "HBO MAX", poster: "/posters/7_ChristmasatthePlaza.jpg" },
   { title: "Holiday in the Wild", where: "Netflix", poster: "/posters/8_HolidayInTheWild.jpg" },
