@@ -21,7 +21,7 @@ export const MOVIES: Movie[] = [
   { title: "Love Actually", where: "SVTplay", poster: "/posters/13_LoveActually.jpg" },
   { title: "I'll Be Home for Christmas", where: "Netflix", poster: "/posters/14_JagKommerHemIgenTillJul.jpg" },
   { title: "Die Hard", where: "Disney+", poster: "/posters/15_DieHard.jpg" },
-  { title: "Christmas with the Kranks", where: " ", poster: "/posters/16_ChristmaswiththeKranks.jpg" },
+  { title: "Christmas with the Kranks", where: "Click Here", poster: "/posters/16_ChristmaswiththeKranks.jpg", watchUrl: "https://www.bilibili.tv/en/video/4797724904265728" },
   { title: "Operation Christmas Drop", where: "Netflix", poster: "/posters/17_OperationChristmasDrop.jpg" },
   { title: "Tomten är far till alla barnen", where: "Netflix", poster: "/posters/18_tomtenArFar.jpg" },
   { title: "Ebenezer", where: "Filmstaden", poster: "/posters/19_Ebenezer.jpg" },
