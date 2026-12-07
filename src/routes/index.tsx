@@ -93,7 +93,12 @@ const [day, setDay] = useState<number | null>(
   <div className="reveal-in movie-layout">
     <div className="movie-poster-slot">
       <img
-        src={movie.poster ?? posterExample}
+        src={
+  movie.poster
+    ? `/Julfilm/${movie.poster.replace(/^\/+/, "")}`
+    : posterExample
+}
+
         alt={`Poster for ${movie.title}`}
         width={768}
         height={1152}
