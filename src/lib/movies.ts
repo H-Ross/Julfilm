@@ -6,7 +6,7 @@
 //           then write e.g. poster: "/posters/day1.jpg". Leave it out to use the example picture.
 export type Movie = { title: string; where: string; poster?: string };
 export const MOVIES: Movie[] = [
-  { title: "The Holiday Calendar", where: "Netflix", poster: "/posters/1_theHolidayCalendar.jpg" },
+  { title: "The Holiday Calendar", where: "Netflix", poster: "/posters/1_theHolidayCalendar.jpg", watchUrl: "https://www.netflix.com/" },
   { title: "The Holiday", where: "Netflix", poster: "/posters/2_theHoliday.jpg" },
   { title: "Holidate", where: "Netflix", poster: "/posters/3_Holidate.jpg" },
   { title: "The Christmas Chronicles", where: "Netflix", poster: "/posters/4_ChristmasChronicles.jpg" },
