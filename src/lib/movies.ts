@@ -6,7 +6,7 @@
 //           then write e.g. poster: "/posters/day1.jpg". Leave it out to use the example picture.
 export type Movie = { title: string; where: string; poster?: string; watchUrl?: string };
 export const MOVIES: Movie[] = [
-  { title: "The Holiday Calendar", where: "Netflix", poster: "/posters/1_theHolidayCalendar.jpg", watchUrl: "https://www.netflix.com/" },
+  { title: "The Holiday Calendar", where: "Clcik Here", poster: "/posters/1_theHolidayCalendar.jpg", watchUrl: "https://alugha.com/videos/2807be50-50de-11eb-9e74-f50b17c59cf0?lang=eng"},
   { title: "The Holiday", where: "Netflix", poster: "/posters/2_theHoliday.jpg" },
   { title: "Holidate", where: "Netflix", poster: "/posters/3_Holidate.jpg" },
   { title: "The Christmas Chronicles", where: "Netflix", poster: "/posters/4_ChristmasChronicles.jpg" },
@@ -26,7 +26,7 @@ export const MOVIES: Movie[] = [
   { title: "Tomten är far till alla barnen", where: "Netflix", poster: "/posters/18_tomtenArFar.jpg" },
   { title: "Ebenezer", where: "Filmstaden", poster: "/posters/19_Ebenezer.jpg" },
   { title: "Fanny och Alexander", where: "SVTplay", poster: "/posters/20_FannyoAlexander.jpg" },
-  { title: "It's a Wonderful Life", where: " ", poster: "/posters/21_ItsaWonderfulLife.jpg" },
+  { title: "It's a Wonderful Life", where: "Click Here", poster: "/posters/21_ItsaWonderfulLife.jpg", watchUrl: "https://alugha.com/videos/2807be50-50de-11eb-9e74-f50b17c59cf0?lang=eng"},
   { title: "Office Christmas Party", where: "Netflix", poster: "/posters/22_OfficeChristmasParty.jpg" },
   { title: "A Christmas Carol", where: "Disney+", poster: "/posters/23_AChristmasCarol.jpg" },
   { title: "Karl-Bertil Jonssons Julafton", where: "Netflix", poster: "/posters/24_KarlBertilJonsson.jpg" },
