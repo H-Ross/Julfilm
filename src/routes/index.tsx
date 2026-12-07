@@ -4,6 +4,7 @@ import { MOVIES } from "@/lib/movies";
 import stockholmBg from "@/assets/northern-lights.jpg";
 import posterExample from "@/assets/poster-example.jpg";
 import { SnowCanvas } from "@/components/SnowCanvas";
+import { MovieWatch } from "@/components/MovieWatch";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -74,7 +75,14 @@ const [day, setDay] = useState<number | null>(
       </header>
 
       <div key={`${day}-${shake}`} className={`relative ${shake ? "globe-shake" : ""} flex flex-col items-center`}>
-        <button type="button" aria-label="Shake the snowglobe" onClick={doShake} className="globe globe-xl globe-real">
+        <div className="globe globe-xl globe-real">
+  <button
+    type="button"
+    aria-label="Shake the snowglobe"
+    onClick={doShake}
+    className="absolute inset-0 z-0 rounded-full bg-transparent cursor-pointer"
+  />
+
           <SnowCanvas shake={shake} />
           <div className="glass-rim" />
           {shake > 0 && <div key={`bz-${shake}`} className="blizzard" />}
@@ -83,8 +91,9 @@ const [day, setDay] = useState<number | null>(
           <div
   className={
     movie && showMovie
-      ? "movie-content z-10 text-center"
-      : "relative z-10 text-center px-10"
+      ? "movie-content z-10 text-center pointer-events-none"
+      : "relative z-10 text-center px-10 pointer-events-none"
+
   }
 >
 
@@ -115,10 +124,8 @@ const [day, setDay] = useState<number | null>(
       {movie.title}
     </h2>
 
-    <p className="movie-watch text-sm text-muted-foreground">
-      Watch on
-      <span className="streaming-badge">{movie.where}</span>
-    </p>
+    <MovieWatch movie={movie} />
+
   </div>
 ) : (
   <div className="mystery">
@@ -144,7 +151,7 @@ const [day, setDay] = useState<number | null>(
               </>
             )}
           </div>
-        </button>
+        </div>
         <div className="stand"><div className="stand-collar" /><div className="stand-body"></div></div>
         <p className="hint-pill mt-4 text-sm text-foreground">{!movie ? "Come back on December 1st 🎄" : showMovie ? "Shake again for more snow ❄️" : "Click the globe to shake it and reveal the movie ❄️"}</p>
       </div>
