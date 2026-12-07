@@ -116,9 +116,24 @@ const [day, setDay] = useState<number | null>(
     </p>
   </div>
 ) : (
+  <div className="mystery">
+    <div className="mystery-card font-display">
+      <div className="flex flex-col items-center leading-none">
+        <span className="text-2xl tracking-widest uppercase">
+          Day
+        </span>
+        <span>{day}</span>
+      </div>
+    </div>
 
-            ) : (
-              <>
+    <p className="font-display text-2xl md:text-3xl text-foreground mt-4">
+      Shake to reveal
+    </p>
+  </div>
+)
+) : (
+  <>
+
                 <div className="mystery"><div className="mystery-card font-display">?</div></div>
                 <p className="font-display text-3xl text-foreground mt-4">Opening soon</p><p className="mt-2 text-sm text-muted-foreground">Opens December 1st</p>
               </>
