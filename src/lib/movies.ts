@@ -4,7 +4,7 @@
 //   where:  where to watch (Netflix, Disney+ ...)
 //   poster: picture file name. Put the picture in the "public/posters" folder,
 //           then write e.g. poster: "/posters/day1.jpg". Leave it out to use the example picture.
-export type Movie = { title: string; where: string; poster?: string };
+export type Movie = { title: string; where: string; poster?: string; watchUrl?: string };
 export const MOVIES: Movie[] = [
   { title: "The Holiday Calendar", where: "Netflix", poster: "/posters/1_theHolidayCalendar.jpg", watchUrl: "https://www.netflix.com/" },
   { title: "The Holiday", where: "Netflix", poster: "/posters/2_theHoliday.jpg" },
